@@ -114,10 +114,23 @@ Dedicated to ensuring the software's integrity, this interface serves as a platf
 
 # 6. Non-Functional / Operational Requirements
 
-## Non-functional Requirements:
-- [List non-functional requirements].
+## System Maintenance, Support, and Availability
 
-## Maintenance and Support:
+### Maintenance
+
+To oversee changes to the codebase, a robust version control system (GitHub) will be implemented. This ensures systematic documentation of updates and modifications, allowing for easy reversals if needed.
+
+As the project progresses, new features and functionalities may be introduced to adapt to evolving requirements or user preferences. This could entail upgrading existing components or integrating additional modules to augment the system's capabilities.
+
+### Support
+
+In-depth documentation will be consistently upheld, serving as a valuable reference for ongoing and future development endeavors.
+
+### Availability
+
+To guarantee accessibility and minimize latency, the application will be accessible from multiple regions.
+
+### Maintenance and Support:
 - Comprehensive documentation for reference.
 - Introduction of new features and functionalities.
 - Accessibility from multiple regions for availability and low latency.
