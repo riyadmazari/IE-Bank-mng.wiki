@@ -49,25 +49,25 @@ Compliance with relevant policies and regulations.
 
 The IE Bank System project is dedicated to improving an existing banking software. The software integrates a diverse set of technologies to form a comprehensive banking system. It is important to note that this project is part of a larger system, leveraging various services provided by Azure.
 
-#### Components
+### Components:
 
-##### Azure Platform
+#### Azure Platform:
 
 Microsoft's Azure, a cloud computing platform, is a vital element in this project. It is employed for hosting the application, deploying resources, and integrating various services.
 
-##### Database
+#### Database:
 
 For structured data storage and retrieval, PostgreSQL is utilized within the Azure environment.
 
-##### Back End
+#### Back End:
 
 The server-side logic and functionality of the application are developed using Python, specifically the Flask framework. This component handles requests from the front end, processes data, and interacts with the database.
 
-##### GitHub
+#### GitHub:
 
 GitHub, a web-based platform for version control and collaboration, is instrumental in managing and tracking changes to the project's codebase. It is used for version control, issue tracking, and collaboration.
 
-##### Front End
+#### Front End:
 
 Vue.js is employed to develop the user interface. It is responsible for presenting information and facilitating user interactions.
 
