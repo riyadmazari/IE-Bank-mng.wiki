@@ -137,25 +137,61 @@ To guarantee accessibility and minimize latency, the application will be accessi
 
 # 7. Software Modeling
 
-## Use Case and Sequential Model
-
-[Insert Use Case and Sequence diagrams as described].
-
 ## Class Model:
-The class model includes the Account class with attributes [List attributes].
+The class model includes the Account class with attributes: account_name, account_country, account_number, account_balance, account_currency, account_status.
 
 ## Database Modeling:
-The database stores the Account class with attributes [List attributes].
+The database stores the Account class with the same attributes.
 
 # 8. Software Quality Assurance (SQA) Requirements
 
 ## Test Plan
 
 ### Testing Approach:
-Overview of the plan for testing the entire system involves [provide an overview].
+Our testing strategy aligns with application requirements, ensuring quality and reliability of new features. Using unit and functional tests, we evaluate system routes and properties within the Account class. Tests run automatically in the backend workflow, and successful completion depends on passing all tests.
 
 ### Testing Tasks to be Performed:
-List of tasks enabling resource and time decisions include [list tasks].
+#### Functional Tests:
+##### Retrieving an account by ID
+*Steps*
+1. **GIVEN** a Flask application
+2. **WHEN** the '/accounts' page is requested (GET)
+3. **THEN** check the response is valid
 
-### Responsible Individuals or Organizations:
-[Mention responsibilities].
+##### Deleting an account
+*Steps*
+1. **GIVEN** a Flask application
+2. **WHEN** the '/accounts' page is posted to delete (DELETE)
+3. **THEN** check the response is valid
+
+##### Updating an account
+*Steps*
+1. **GIVEN** a Flask application
+2. **WHEN** the '/accounts' page is posted to (PUT) with a name
+3. **THEN** check the response is valid
+
+##### Creating an account
+*Steps*
+1. **GIVEN** a Flask application
+2. **WHEN** the '/accounts' page is posted to (POST)
+3. **THEN** check the response is valid
+
+#### Unit Tests
+
+##### Creating an Account
+*Steps*
+1. **GIVEN** an Account model
+2. **WHEN** a new Account is created
+3. **THEN** check the name, account_number, balance, currency, status, and created_at fields are defined correctly
+
+##### Account Representation
+*Steps*
+1. **GIVEN** an Account model
+2. **WHEN** a new Account is created
+3. **THEN** check the __repr__ method is defined correctly
+
+##### Account Deactivation
+*Steps*
+1. **GIVEN** an Account model
+2. **WHEN** a new Account is created
+3. **THEN** check the __deactivate__ method is defined correctly
