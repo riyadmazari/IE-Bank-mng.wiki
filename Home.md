@@ -99,12 +99,18 @@ These components collaborate seamlessly to shape a robust banking software syste
 # 5. Interface Requirements
 
 ## Major Interfaces:
-- #####Frontend UI (Vue.js):##### This interface plays a pivotal role in conveying information to users and facilitating their engagement with the application. It encompasses components, pages, and views meticulously crafted using Vue.js.
-- #####RESTful API (Flask):##### The backbone of communication between the frontend and backend, this interface defines endpoints and methods (GET, POST, PUT, DELETE). It empowers the frontend to dispatch requests to the backend and seamlessly receive responses.
-- #####Database (PostgreSQL via Flask-SQLAlchemy):##### Operating as a bridge between the backend and the PostgreSQL database, this interface manages interactions. It includes executing queries, retrieving and storing data, and manipulating information.
-- #####Azure Cloud:##### Responsible for orchestrating interactions with the Azure cloud platform, this interface handles resource deployment, configuration management, and taps into various Azure services to ensure seamless operation.
-- #####GitHub:##### Functioning as a hub for version control and collaboration, this interface enables developers to engage with the codebase. It facilitates tasks such as creating branches, submitting pull requests, and merging changes to enhance collaborative development.
-- #####Testing (Pytest):##### Dedicated to ensuring the software's integrity, this interface serves as a platform for unit testing. It employs test cases, fixtures, and assertions to validate that the code aligns with specified criteria, ensuring robust functionality.
+- #####Frontend UI (Vue.js):
+This interface plays a pivotal role in conveying information to users and facilitating their engagement with the application. It encompasses components, pages, and views meticulously crafted using Vue.js.
+- #####RESTful API (Flask):
+The backbone of communication between the frontend and backend, this interface defines endpoints and methods (GET, POST, PUT, DELETE). It empowers the frontend to dispatch requests to the backend and seamlessly receive responses.
+- #####Database (PostgreSQL via Flask-SQLAlchemy):
+Operating as a bridge between the backend and the PostgreSQL database, this interface manages interactions. It includes executing queries, retrieving and storing data, and manipulating information.
+- #####Azure Cloud:
+Responsible for orchestrating interactions with the Azure cloud platform, this interface handles resource deployment, configuration management, and taps into various Azure services to ensure seamless operation.
+- #####GitHub:
+Functioning as a hub for version control and collaboration, this interface enables developers to engage with the codebase. It facilitates tasks such as creating branches, submitting pull requests, and merging changes to enhance collaborative development.
+- #####Testing (Pytest):
+Dedicated to ensuring the software's integrity, this interface serves as a platform for unit testing. It employs test cases, fixtures, and assertions to validate that the code aligns with specified criteria, ensuring robust functionality.
 
 # 6. Non-Functional / Operational Requirements
 
