@@ -152,46 +152,39 @@ Our testing strategy aligns with application requirements, ensuring quality and 
 
 ### Testing Tasks to be Performed:
 #### Functional Tests:
-##### Retrieving an account by ID
-*Steps*
+##### Retrieving an account by ID:
 1. **GIVEN** a Flask application
 2. **WHEN** the '/accounts' page is requested (GET)
 3. **THEN** check the response is valid
 
-##### Deleting an account
-*Steps*
+##### Deleting an account:
 1. **GIVEN** a Flask application
 2. **WHEN** the '/accounts' page is posted to delete (DELETE)
 3. **THEN** check the response is valid
 
-##### Updating an account
-*Steps*
+##### Updating an account:
 1. **GIVEN** a Flask application
 2. **WHEN** the '/accounts' page is posted to (PUT) with a name
 3. **THEN** check the response is valid
 
-##### Creating an account
-*Steps*
+##### Creating an account:
 1. **GIVEN** a Flask application
 2. **WHEN** the '/accounts' page is posted to (POST)
 3. **THEN** check the response is valid
 
 #### Unit Tests
 
-##### Creating an Account
-*Steps*
+##### Creating an Account:
 1. **GIVEN** an Account model
 2. **WHEN** a new Account is created
 3. **THEN** check the name, account_number, balance, currency, status, and created_at fields are defined correctly
 
-##### Account Representation
-*Steps*
+##### Account Representation:
 1. **GIVEN** an Account model
 2. **WHEN** a new Account is created
 3. **THEN** check the __repr__ method is defined correctly
 
-##### Account Deactivation
-*Steps*
+##### Account Deactivation:
 1. **GIVEN** an Account model
 2. **WHEN** a new Account is created
 3. **THEN** check the __deactivate__ method is defined correctly
