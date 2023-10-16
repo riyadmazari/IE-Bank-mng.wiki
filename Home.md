@@ -43,23 +43,38 @@ Compliance with relevant policies and regulations.
 
 # 3. General System Description
 
-## System Context:
-The IE Bank System project enhances an existing banking software as part of a larger system.
+## System:
 
-## System Environments and Modes:
-- Local, Development, User Acceptance Testing (UAT).
-- Testing locally, deploying to cloud environments.
+### IE Bank System Project Overview
 
-## User Characteristics:
-Characteristics affecting software requirements: [List relevant characteristics].
+The IE Bank System project is dedicated to improving an existing banking software. The software integrates a diverse set of technologies to form a comprehensive banking system. It is important to note that this project is part of a larger system, leveraging various services provided by Azure.
 
-## Operational Scenarios:
-Descriptive examples of system usage: [Provide examples].
+#### Components
 
-## Standards, Procedures, and Processes:
-- Comprehensive documentation for reference.
-- Software coding standards or practices: [Specify standards].
-- Reports and review standards: [Specify standards].
+##### Azure Platform
+
+Microsoft's Azure, a cloud computing platform, is a vital element in this project. It is employed for hosting the application, deploying resources, and integrating various services.
+
+##### Database
+
+For structured data storage and retrieval, PostgreSQL is utilized within the Azure environment.
+
+##### Back End
+
+The server-side logic and functionality of the application are developed using Python, specifically the Flask framework. This component handles requests from the front end, processes data, and interacts with the database.
+
+##### GitHub
+
+GitHub, a web-based platform for version control and collaboration, is instrumental in managing and tracking changes to the project's codebase. It is used for version control, issue tracking, and collaboration.
+
+##### Front End
+
+Vue.js is employed to develop the user interface. It is responsible for presenting information and facilitating user interactions.
+
+## System Collaboration
+
+These components collaborate seamlessly to shape a robust banking software system. Together, they ensure smooth operation, effective data management, and a user-friendly interface.
+
 
 # 4. Functional Requirements
 
