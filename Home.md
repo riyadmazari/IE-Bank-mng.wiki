@@ -99,7 +99,7 @@ These components collaborate seamlessly to shape a robust banking software syste
 # 5. Interface Requirements
 
 ## Major Interfaces:
-- #####Frontend UI (Vue.js):
+- ##### Frontend UI (Vue.js): #####
 This interface plays a pivotal role in conveying information to users and facilitating their engagement with the application. It encompasses components, pages, and views meticulously crafted using Vue.js.
 - #####RESTful API (Flask):
 The backbone of communication between the frontend and backend, this interface defines endpoints and methods (GET, POST, PUT, DELETE). It empowers the frontend to dispatch requests to the backend and seamlessly receive responses.
